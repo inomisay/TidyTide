@@ -7,7 +7,7 @@
 <p align="center">A small Windows app that turns <code>1 (1).jpg</code>, <code>1 (2).jpg</code> … into <code>1.jpg</code>, <code>2.jpg</code> …</p>
 
 <p align="center">
-  <a href="https://tidytide.vercel.app"><b>Website</b></a> ·
+  <a href="https://tidytide.pages.dev"><b>Website</b></a> ·
   <a href="https://github.com/inomisay/TidyTide/archive/refs/heads/main.zip"><b>Download</b></a> ·
   <a href="https://github.com/sponsors/inomisay"><b>♥ Sponsor</b></a> ·
   <a href="LICENSE">GPL-3.0</a>
